@@ -1,0 +1,10 @@
+# Core dependency for local compositing, retouching, and size exports
+Pillow>=10.0.0
+
+# Optional: local AI background removal on Windows, Linux, or macOS
+# pip install "rembg[cpu]>=2.0.50"
+# Or with NVIDIA GPU:
+# pip install "rembg[gpu]>=2.0.50"
+
+# Optional: read iPhone .HEIC photos directly on Windows / Linux
+# pip install pillow-heif>=0.16.0

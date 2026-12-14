@@ -1,0 +1,17 @@
+# OS & Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env*
+
+# Compiled macOS binary (compile locally via swiftc)
+skills/product-photo-studio/scripts/remove_bg
+
+# Sample / user working media folders
+originals/
+transparent/
+backgrounds/
+output/
+variantes/
