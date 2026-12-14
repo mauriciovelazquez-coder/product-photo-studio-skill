@@ -29,7 +29,7 @@ A cross-platform **Agent Skill (`SKILL.md`)** for **Antigravity, Claude Code, Co
 
 #### Option 1 — CLI (`skills`)
 ```bash
-npx skills add <your-github-user>/product-photo-studio-skill
+npx skills add mauriciovelazquez-coder/product-photo-studio-skill
 ```
 
 #### Option 2 — Manual Copy
@@ -95,7 +95,7 @@ Un **Agent Skill (`SKILL.md`)** multiplataforma para **Antigravity, Claude Code,
 
 #### Opción 1 — CLI (`skills`)
 ```bash
-npx skills add <tu-usuario-github>/product-photo-studio-skill
+npx skills add mauriciovelazquez-coder/product-photo-studio-skill
 ```
 
 #### Opción 2 — Manual
